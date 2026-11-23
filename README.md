@@ -532,3 +532,6 @@ bytes to queued ranges. Fixed audio and in-flight work remain reserved. The
 original short-video path is preserved. Testing showed better use of the requested
 cap; matched-actual-size quality tied a manually retuned uniform baseline.
 See [measurements and limitations](reports/INDEXED_SEEK_COMPRESSION.md).
+
+btw.. I cant really stop anybody from taking my idea for making it run in a browser... but.. please dont take my idea.. thank you :3
+
